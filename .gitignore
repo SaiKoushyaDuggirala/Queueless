@@ -1,0 +1,15 @@
+# Spring Boot
+/backend/target/
+/backend/.mvn/
+/backend/*.iml
+
+# React
+/frontend/node_modules/
+/frontend/build/
+
+# General
+*.log
+*.env
+.idea/
+.vscode/
+ 
