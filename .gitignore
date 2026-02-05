@@ -1,15 +1,10 @@
-# Spring Boot
-/backend/target/
-/backend/.mvn/
-/backend/*.iml
+# Node
+node_modules/
+.env
 
-# React
-/frontend/node_modules/
-/frontend/build/
-
-# General
+# Java / Spring Boot
+target/
 *.log
-*.env
-.idea/
-.vscode/
- 
+
+# OS files
+.DS_Store
